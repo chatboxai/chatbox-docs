@@ -27,7 +27,6 @@
 
 * [Pricing Plans](chatbox-ai-premium/plans.md)
 * [Subscription Management](chatbox-ai-premium/subscription-management.md)
-* [Use Chatbox AI in Third-Party Apps](chatbox-ai-premium/openai-compatible-api.md)
 
 ## FAQ <a href="#faq" id="faq"></a>
 
